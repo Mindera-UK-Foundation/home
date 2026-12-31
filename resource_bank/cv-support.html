@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Support | Mindera UK Foundation Resources</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Mindera UK Foundation Resources</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Toggle navigation menu">
+        Menu
+      </button>
+      <nav id="site-navigation" class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="check-in.html">Check-in Calls</a></li>
+          <li><a href="cv-support.html" aria-current="page">CV Support</a></li>
+          <li><a href="work-experience.html">Work Experience</a></li>
+          <li><a href="charities.html">Charities & Support</a></li>
+          <li><a href="career-support.html">Career Support</a></li>
+          <li><a href="courses.html">Studying & Courses</a></li>
+          <li><a href="self-learning.html">Self-Learning</a></li>
+          <li><a href="get-in-touch.html">Get in Touch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-label="Page introduction">
+    <div class="hero-inner">
+      <h1>CV Support</h1>
+      <p>Book a free 1-1 appointment with Mindera UK's recruitment team.</p>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <section class="band">
+      <h2>Free support from Mindera's recruitment team</h2>
+      <p><strong>Ready for your next step?</strong> Tabby and Jamie from Mindera UK's recruitment team are offering 1-1 real-time feedback sessions to help you polish your CV. Get inside help on what tech employers are looking for and level up your application.</p>
+      <div class="btn-group">
+        <a class="btn" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ0tKzwgFOwmlT0sdMLFl7fFFD2gG7BvgXrV69jsKm2fUtlAvRdsKsF92zJ8hwn-IFxQVhDYVfYB" target="_blank" rel="noopener noreferrer">Open CV Booking Page in New Tab</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="cv-calendar-heading">
+      <h2 id="cv-calendar-heading">Schedule Your Appointment</h2>
+      <div class="embed-wrapper">
+        <iframe src="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ0tKzwgFOwmlT0sdMLFl7fFFD2gG7BvgXrV69jsKm2fUtlAvRdsKsF92zJ8hwn-IFxQVhDYVfYB" title="CV Screening appointment booking with Mindera UK"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Mindera UK Foundation Resource Bank &middot; <a href="get-in-touch.html">Connect and get in touch</a> &middot; <a href="https://www.linkedin.com/company/mindera-uk-foundation/" target="_blank" rel="noopener noreferrer">Mindera UK Foundation on LinkedIn</a></p>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('site-navigation');
+      if (btn && nav) {
+        btn.addEventListener('click', function () {
+          var isOpen = nav.classList.toggle('open');
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

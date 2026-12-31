@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Self-Learning Resources | Mindera UK Foundation Resources</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Mindera UK Foundation Resources</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Toggle navigation menu">
+        Menu
+      </button>
+      <nav id="site-navigation" class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="check-in.html">Check-in Calls</a></li>
+          <li><a href="cv-support.html">CV Support</a></li>
+          <li><a href="work-experience.html">Work Experience</a></li>
+          <li><a href="charities.html">Charities & Support</a></li>
+          <li><a href="career-support.html">Career Support</a></li>
+          <li><a href="courses.html">Studying & Courses</a></li>
+          <li><a href="self-learning.html" aria-current="page">Self-Learning</a></li>
+          <li><a href="get-in-touch.html">Get in Touch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-label="Page introduction">
+    <div class="hero-inner">
+      <h1>Self-Learning Resources</h1>
+      <p>Curated self-study guides, free websites, and topic areas.</p>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <section class="band">
+      <h2>Curated Self-Learning Resources</h2>
+      <p>These pages hold a selection of curated self-learning resources, including links to free software, free-access books, YouTube playlists, and online slides. Explore the topic areas below or visit <a href="courses.html">Studying and Courses</a>.</p>
+      <div class="btn-group">
+        <a class="btn" href="courses.html#programming">Programming</a>
+        <a class="btn" href="courses.html#cybersecurity">Cybersecurity</a>
+        <a class="btn btn-outline" href="courses.html#underrepresented">AI Resources</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>General Self-Study Websites</h2>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <h3>MIT OpenCourseWare</h3>
+            <p>Access university-level content for free from the Massachusetts Institute of Technology. Covers computing as well as many other subjects. Best for intermediate learners or specific topics.</p>
+          </div>
+          <a class="btn" href="https://ocw.mit.edu/" target="_blank" rel="noopener noreferrer">Visit MIT OpenCourseWare</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Mindera UK Foundation Resource Bank &middot; <a href="get-in-touch.html">Connect and get in touch</a> &middot; <a href="https://www.linkedin.com/company/mindera-uk-foundation/" target="_blank" rel="noopener noreferrer">Mindera UK Foundation on LinkedIn</a></p>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('site-navigation');
+      if (btn && nav) {
+        btn.addEventListener('click', function () {
+          var isOpen = nav.classList.toggle('open');
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Mindera UK Foundation Resources</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Mindera UK Foundation Resources</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Toggle navigation menu">
+        Menu
+      </button>
+      <nav id="site-navigation" class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="check-in.html">Check-in Calls</a></li>
+          <li><a href="cv-support.html">CV Support</a></li>
+          <li><a href="work-experience.html">Work Experience</a></li>
+          <li><a href="charities.html">Charities & Support</a></li>
+          <li><a href="career-support.html">Career Support</a></li>
+          <li><a href="courses.html">Studying & Courses</a></li>
+          <li><a href="self-learning.html">Self-Learning</a></li>
+          <li><a href="get-in-touch.html">Get in Touch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-label="Page introduction">
+    <div class="hero-inner">
+      <h1>Mindera UK Foundation Resources</h1>
+      <p>Curated learning resources, job boards, work experience, and support charities to help you build your future in tech.</p>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <section class="band">
+      <h2>Resource Bank</h2>
+      <p>We have tried to collect a selection of resources that will hopefully help you with your future into tech. We have curated a selection of learning resources, job boards, and highlighted charities and organisations that you can look towards to better help you progress.</p>
+      <p><strong>Need anything else?</strong> Get in touch using our <a href="get-in-touch.html">Connect and get in touch</a> page.</p>
+      <p><strong>Thank you!</strong> &mdash; Georgie and Damien</p>
+      <div class="btn-group">
+        <a class="btn" href="https://www.linkedin.com/in/georgina-leslie/" target="_blank" rel="noopener noreferrer">Georgie on LinkedIn</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/damiensreynolds/" target="_blank" rel="noopener noreferrer">Damien on LinkedIn</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="explore-heading">
+      <h2 id="explore-heading">Explore Resources</h2>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <h3>Check-in Calls</h3>
+            <p>Book a free Tuesday afternoon catch-up with Georgie for job application help or programming support.</p>
+          </div>
+          <a class="btn" href="check-in.html">Book a Check-in Call</a>
+        </article>
+        <article class="card">
+          <div>
+            <h3>CV Support</h3>
+            <p>Book a free 1-1 feedback session with Tabby and Jamie from Mindera UK's recruitment team.</p>
+          </div>
+          <a class="btn" href="cv-support.html">Book CV Support</a>
+        </article>
+        <article class="card">
+          <div>
+            <h3>Work Experience</h3>
+            <p>Virtual and in-person placements including FuturesForAll, Next Tech Girls, Springpod, and NHS hubs.</p>
+          </div>
+          <a class="btn" href="work-experience.html">View Placements</a>
+        </article>
+        <article class="card">
+          <div>
+            <h3>Career Support</h3>
+            <p>Charities, mentoring, and job boards including The King's Trust, National Careers Service, and Gradcracker.</p>
+          </div>
+          <a class="btn" href="career-support.html">Explore Career Support</a>
+        </article>
+        <article class="card">
+          <div>
+            <h3>Studying &amp; Courses</h3>
+            <p>Free bootcamps, online learning sites, cybersecurity, programming, and programmes for under-represented groups.</p>
+          </div>
+          <a class="btn" href="courses.html">Browse Courses</a>
+        </article>
+        <article class="card">
+          <div>
+            <h3>Charities &amp; General Support</h3>
+            <p>Housing, LGBTQI+, mental health, youth activities, neurodiversity, and women &amp; girls support charities.</p>
+          </div>
+          <a class="btn" href="charities.html">Find Support</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="band-tint" aria-labelledby="chatbot-heading">
+      <h2 id="chatbot-heading">Not sure where to start?</h2>
+      <p>Our Chatbot may be able to point you in the right direction &mdash; try it below.</p>
+      <div id="noupe-chatbot-container">
+        <script src="https://www.noupe.com/embed/019dbf98d729767abac6c477455d87e2cbdb.js"></script>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Mindera UK Foundation Resource Bank &middot; <a href="get-in-touch.html">Connect and get in touch</a> &middot; <a href="https://www.linkedin.com/company/mindera-uk-foundation/" target="_blank" rel="noopener noreferrer">Mindera UK Foundation on LinkedIn</a></p>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('site-navigation');
+      if (btn && nav) {
+        btn.addEventListener('click', function () {
+          var isOpen = nav.classList.toggle('open');
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

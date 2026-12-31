@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Check-in Calls | Mindera UK Foundation Resources</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Mindera UK Foundation Resources</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Toggle navigation menu">
+        Menu
+      </button>
+      <nav id="site-navigation" class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="check-in.html" aria-current="page">Check-in Calls</a></li>
+          <li><a href="cv-support.html">CV Support</a></li>
+          <li><a href="work-experience.html">Work Experience</a></li>
+          <li><a href="charities.html">Charities & Support</a></li>
+          <li><a href="career-support.html">Career Support</a></li>
+          <li><a href="courses.html">Studying & Courses</a></li>
+          <li><a href="self-learning.html">Self-Learning</a></li>
+          <li><a href="get-in-touch.html">Get in Touch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-label="Page introduction">
+    <div class="hero-inner">
+      <h1>Check-in Calls</h1>
+      <p>Book a free catch-up with Georgie on Tuesday afternoons.</p>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <section class="band">
+      <h2>Need some support or help?</h2>
+      <p>Want support on job applications or help with a specific programming challenge? Book a time with Georgie below. Let her know beforehand what you want support with and she will make sure she is prepared to help you with whatever you may need.</p>
+      <p>Every <strong>Tuesday afternoon</strong> Georgie has bookable time. If that doesn't work, get in touch via email and she'll book you in for another time.</p>
+      <div class="btn-group">
+        <a class="btn" href="https://calendar.app.google/r3inkSm1rSvoxpwP9" target="_blank" rel="noopener noreferrer">Open Booking Page in New Tab</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="calendar-heading">
+      <h2 id="calendar-heading">Book a Catch-up</h2>
+      <div class="embed-wrapper">
+        <iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ16bkFODdPIYXgrrm16OzQnQTHo8wpYl1uv-BShppq-9TNJ5lgjjPtO3n-34uzVPPWPbJVQzZ-W?gv=true" title="Book a free check-in call with Georgie"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Mindera UK Foundation Resource Bank &middot; <a href="get-in-touch.html">Connect and get in touch</a> &middot; <a href="https://www.linkedin.com/company/mindera-uk-foundation/" target="_blank" rel="noopener noreferrer">Mindera UK Foundation on LinkedIn</a></p>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('site-navigation');
+      if (btn && nav) {
+        btn.addEventListener('click', function () {
+          var isOpen = nav.classList.toggle('open');
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

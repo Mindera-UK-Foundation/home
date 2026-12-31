@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect and get in touch | Mindera UK Foundation Resources</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Gochi+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Mindera UK Foundation Resources</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Toggle navigation menu">
+        Menu
+      </button>
+      <nav id="site-navigation" class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="check-in.html">Check-in Calls</a></li>
+          <li><a href="cv-support.html">CV Support</a></li>
+          <li><a href="work-experience.html">Work Experience</a></li>
+          <li><a href="charities.html">Charities & Support</a></li>
+          <li><a href="career-support.html">Career Support</a></li>
+          <li><a href="courses.html">Studying & Courses</a></li>
+          <li><a href="self-learning.html">Self-Learning</a></li>
+          <li><a href="get-in-touch.html" aria-current="page">Get in Touch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-label="Page introduction">
+    <div class="hero-inner">
+      <h1>Connect and get in touch</h1>
+      <p>We're here to help! Reach out via our form or LinkedIn.</p>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <section class="band">
+      <h2>We're here to help!</h2>
+      <p>We want to try and support you as best we can. If you want more resources on a particular topic area or links to other organisations that could help, feel free to fill out the Google Form linked below. We will get back to you as soon as we can!</p>
+      <p>Also connect with us on LinkedIn to see what we are up to.</p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <div>
+          <h3>Google Form to get in touch</h3>
+          <p>Request specific resources, ask a question, or share feedback on the resource bank.</p>
+        </div>
+        <a class="btn" href="https://forms.gle/orgfC9YAMZgLDsoX7" target="_blank" rel="noopener noreferrer">Access contact form here!</a>
+      </article>
+      <article class="card">
+        <div>
+          <h3>LinkedIn</h3>
+          <p>Follow Mindera UK Foundation for updates on workshops, events, and tech opportunities.</p>
+        </div>
+        <a class="btn btn-outline" href="https://www.linkedin.com/company/mindera-uk-foundation/" target="_blank" rel="noopener noreferrer">Mindera UK Foundation Page</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Mindera UK Foundation Resource Bank &middot; <a href="get-in-touch.html">Connect and get in touch</a> &middot; <a href="https://www.linkedin.com/company/mindera-uk-foundation/" target="_blank" rel="noopener noreferrer">Mindera UK Foundation on LinkedIn</a></p>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('site-navigation');
+      if (btn && nav) {
+        btn.addEventListener('click', function () {
+          var isOpen = nav.classList.toggle('open');
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
